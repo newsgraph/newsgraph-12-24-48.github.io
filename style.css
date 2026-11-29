@@ -86,9 +86,9 @@ main {
 }
 
 a {
-  color: #1C1B19;
+  color: #14329c;
   text-decoration: underline;
-  text-decoration-color: #B5AEA2;
+  text-decoration-color: #4a63bd;
   text-underline-offset: 0.2em;
   transition: text-decoration-color 0.15s ease;
 }
